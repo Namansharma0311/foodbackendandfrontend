@@ -1,0 +1,14 @@
+{
+  "name": "decodelabs-eats-backend",
+  "version": "1.0.0",
+  "description": "DecodeLabs Eats - full stack food delivery backend (Project 4)",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3"
+  }
+}

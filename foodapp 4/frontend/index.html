@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>DecodeLabs Eats</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;0,9..144,900;1,9..144,600&family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<div class="menu-band" aria-hidden="true">
+  <div class="menu-band-track">
+    <span>BUTTER CHICKEN №04</span><span>★</span>
+    <span>MARGHERITA PIZZA №11</span><span>★</span>
+    <span>MASALA DOSA №07</span><span>★</span>
+    <span>CLASSIC CHEESEBURGER №19</span><span>★</span>
+    <span>SALMON NIGIRI №23</span><span>★</span>
+    <span>BUTTER CHICKEN №04</span><span>★</span>
+    <span>MARGHERITA PIZZA №11</span><span>★</span>
+    <span>MASALA DOSA №07</span><span>★</span>
+    <span>CLASSIC CHEESEBURGER №19</span><span>★</span>
+    <span>SALMON NIGIRI №23</span><span>★</span>
+  </div>
+</div>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="wordmark" href="#/home">DecodeLabs <em>Eats</em></a>
+    <nav class="nav-actions">
+      <button id="nav-orders" class="link-btn">Orders</button>
+      <button id="nav-cart" class="link-btn cart-btn">
+        Cart <span id="cart-count" class="cart-count">0</span>
+      </button>
+      <div id="auth-area"></div>
+    </nav>
+  </div>
+</header>
+
+<main id="app" class="app"></main>
+
+<template id="tpl-toast"><div class="toast"></div></template>
+
+<div id="toast-root" class="toast-root" aria-live="polite"></div>
+
+<script src="api.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,222 @@
+{
+  "nextId": {
+    "users": 1,
+    "restaurants": 7,
+    "menu_items": 20,
+    "orders": 1,
+    "order_items": 1
+  },
+  "users": [],
+  "restaurants": [
+    {
+      "id": 1,
+      "name": "Tandoor & Table",
+      "cuisine": "North Indian",
+      "rating": 4.6,
+      "delivery_time": "28-35 min",
+      "image_query": "indian tandoori food",
+      "tag": "Trending"
+    },
+    {
+      "id": 2,
+      "name": "Wok This Way",
+      "cuisine": "Chinese",
+      "rating": 4.4,
+      "delivery_time": "25-30 min",
+      "image_query": "chinese noodles wok",
+      "tag": null
+    },
+    {
+      "id": 3,
+      "name": "Basilico",
+      "cuisine": "Italian",
+      "rating": 4.7,
+      "delivery_time": "30-40 min",
+      "image_query": "italian pasta pizza",
+      "tag": "New"
+    },
+    {
+      "id": 4,
+      "name": "Curry Leaf Co.",
+      "cuisine": "South Indian",
+      "rating": 4.5,
+      "delivery_time": "20-28 min",
+      "image_query": "south indian dosa",
+      "tag": null
+    },
+    {
+      "id": 5,
+      "name": "The Burger Bench",
+      "cuisine": "American",
+      "rating": 4.3,
+      "delivery_time": "22-30 min",
+      "image_query": "gourmet burger fries",
+      "tag": "Trending"
+    },
+    {
+      "id": 6,
+      "name": "Sushi Spoke",
+      "cuisine": "Japanese",
+      "rating": 4.8,
+      "delivery_time": "35-45 min",
+      "image_query": "sushi platter",
+      "tag": null
+    }
+  ],
+  "menu_items": [
+    {
+      "id": 1,
+      "restaurant_id": 1,
+      "name": "Butter Chicken",
+      "description": "Slow-simmered tomato gravy, char-grilled chicken",
+      "price": 320,
+      "veg": 0
+    },
+    {
+      "id": 2,
+      "restaurant_id": 1,
+      "name": "Paneer Tikka Masala",
+      "description": "Smoky cottage cheese in spiced curry",
+      "price": 280,
+      "veg": 1
+    },
+    {
+      "id": 3,
+      "restaurant_id": 1,
+      "name": "Garlic Naan",
+      "description": "Tandoor-baked flatbread",
+      "price": 60,
+      "veg": 1
+    },
+    {
+      "id": 4,
+      "restaurant_id": 1,
+      "name": "Dal Makhani",
+      "description": "Black lentils slow cooked overnight",
+      "price": 220,
+      "veg": 1
+    },
+    {
+      "id": 5,
+      "restaurant_id": 2,
+      "name": "Hakka Noodles",
+      "description": "Wok-tossed veg noodles",
+      "price": 210,
+      "veg": 1
+    },
+    {
+      "id": 6,
+      "restaurant_id": 2,
+      "name": "Chilli Chicken",
+      "description": "Indo-Chinese street style",
+      "price": 260,
+      "veg": 0
+    },
+    {
+      "id": 7,
+      "restaurant_id": 2,
+      "name": "Veg Manchurian",
+      "description": "Crispy tossed dumplings in sauce",
+      "price": 230,
+      "veg": 1
+    },
+    {
+      "id": 8,
+      "restaurant_id": 3,
+      "name": "Margherita Pizza",
+      "description": "San Marzano tomato, fior di latte, basil",
+      "price": 350,
+      "veg": 1
+    },
+    {
+      "id": 9,
+      "restaurant_id": 3,
+      "name": "Spaghetti Aglio e Olio",
+      "description": "Garlic, chilli flakes, olive oil",
+      "price": 300,
+      "veg": 1
+    },
+    {
+      "id": 10,
+      "restaurant_id": 3,
+      "name": "Chicken Alfredo",
+      "description": "Creamy parmesan sauce, grilled chicken",
+      "price": 380,
+      "veg": 0
+    },
+    {
+      "id": 11,
+      "restaurant_id": 4,
+      "name": "Masala Dosa",
+      "description": "Crisp rice crepe, spiced potato filling",
+      "price": 140,
+      "veg": 1
+    },
+    {
+      "id": 12,
+      "restaurant_id": 4,
+      "name": "Idli Sambar",
+      "description": "Steamed rice cakes with lentil stew",
+      "price": 100,
+      "veg": 1
+    },
+    {
+      "id": 13,
+      "restaurant_id": 4,
+      "name": "Filter Coffee",
+      "description": "South Indian style decoction coffee",
+      "price": 60,
+      "veg": 1
+    },
+    {
+      "id": 14,
+      "restaurant_id": 5,
+      "name": "Classic Cheeseburger",
+      "description": "Beef patty, cheddar, house sauce",
+      "price": 260,
+      "veg": 0
+    },
+    {
+      "id": 15,
+      "restaurant_id": 5,
+      "name": "Crispy Chicken Burger",
+      "description": "Buttermilk fried chicken thigh",
+      "price": 280,
+      "veg": 0
+    },
+    {
+      "id": 16,
+      "restaurant_id": 5,
+      "name": "Loaded Fries",
+      "description": "Cheese sauce, jalapeños, spring onion",
+      "price": 180,
+      "veg": 1
+    },
+    {
+      "id": 17,
+      "restaurant_id": 6,
+      "name": "California Roll",
+      "description": "Crab, avocado, cucumber",
+      "price": 340,
+      "veg": 0
+    },
+    {
+      "id": 18,
+      "restaurant_id": 6,
+      "name": "Salmon Nigiri (6pc)",
+      "description": "Fresh salmon over seasoned rice",
+      "price": 420,
+      "veg": 0
+    },
+    {
+      "id": 19,
+      "restaurant_id": 6,
+      "name": "Veg Tempura Roll",
+      "description": "Crisp vegetable tempura, spicy mayo",
+      "price": 300,
+      "veg": 1
+    }
+  ],
+  "orders": [],
+  "order_items": []
+}
